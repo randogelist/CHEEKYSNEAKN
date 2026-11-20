@@ -6,7 +6,16 @@ on:
     paths:
       - .github/workflows/import-zenodo.yml
       - scripts/import-zenodo.sh
+      - zenodo_paper.py
   workflow_dispatch:
+    inputs:
+      source:
+        description: Download source
+        type: choice
+        default: public-file
+        options:
+          - public-file
+          - records-api
 
 concurrency: zenodo-23820713
 permissions:
@@ -19,7 +28,11 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
-      - name: Download and verify the published files
+      - name: Download and verify the PDF from its public file link
+        if: inputs.source != 'records-api'
+        run: python3 -m zenodo_paper --refresh
+      - name: Refresh the metadata and files through the records API
+        if: inputs.source == 'records-api'
         run: bash scripts/import-zenodo.sh
       - name: Commit the verified record
         run: |
