@@ -1,0 +1,34 @@
+name: Import Zenodo record 23820713
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/import-zenodo.yml
+      - scripts/import-zenodo.sh
+  workflow_dispatch:
+
+concurrency: zenodo-23820713
+permissions:
+  contents: write
+
+jobs:
+  import:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - name: Download and verify the published files
+        run: bash scripts/import-zenodo.sh
+      - name: Commit the verified record
+        run: |
+          git add -f -- zenodo/23820713/
+          if git diff --cached --quiet; then
+            echo "The verified record is already in the repository."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Import verified files from Zenodo record 23820713"
+          git push origin HEAD:refs/heads/main
