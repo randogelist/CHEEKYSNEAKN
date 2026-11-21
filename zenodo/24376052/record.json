@@ -1,0 +1,116 @@
+{
+  "created": "2026-11-19T17:45:02.259968+00:00",
+  "modified": "2026-11-19T20:49:09.063090+00:00",
+  "id": 24376052,
+  "conceptrecid": "24376051",
+  "doi": "10.5281/zenodo.24376052",
+  "conceptdoi": "10.5281/zenodo.24376051",
+  "doi_url": "https://doi.org/10.5281/zenodo.24376052",
+  "metadata": {
+    "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation. Part III: Conditional Excitation Scales and the Paula-Particle Candidate",
+    "doi": "10.5281/zenodo.24376052",
+    "publication_date": "2026-11-19",
+    "description": "<p>This third paper in the series studies conditional excitation scales in a specified free four-dimensional Maxwell model with global SU(3) adjoint labels. In a normal-ordered invariant local operator algebra, with nonnull descendants retained, the minimum scaling dimensions in the fixed-axis SO(3) channels 2⁺⁻ and 0⁺⁻ are six and seven. Under explicit free-field realization and state&ndash;operator assumptions, these give cylinder excitation energies 6ℏc/R and 7ℏc/R. The additional matching prescription 4ℏc/R = K yields the pair 3K/2 and 7K/4, with ratio 7/6 and splitting K/4. Part I provides the phenomenological calibration; Part II provides vacuum-shift invariance and an optional vacuum-scale rewriting. The correspondence with interacting, infinite-volume particle poles remains unresolved.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Golkowski, Richard",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "radial quantization",
+      "local operator algebra",
+      "free Maxwell theory",
+      "SU(3)",
+      "charge conjugation",
+      "vacuum subtraction",
+      "spectral calibration",
+      "Paula-Particle"
+    ],
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "24376051"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation. Part III: Conditional Excitation Scales and the Paula-Particle Candidate",
+  "links": {
+    "self": "https://zenodo.org/api/records/24376052",
+    "self_html": "https://zenodo.org/records/24376052",
+    "preview_html": "https://zenodo.org/records/24376052?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.24376052",
+    "self_doi": "https://doi.org/10.5281/zenodo.24376052",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24376052",
+    "reserve_doi": "https://zenodo.org/api/records/24376052/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/24376051",
+    "parent_html": "https://zenodo.org/records/24376051",
+    "parent_doi": "https://doi.org/10.5281/zenodo.24376051",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24376051",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24376052/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24376052/sequence/default",
+    "files": "https://zenodo.org/api/records/24376052/files",
+    "media_files": "https://zenodo.org/api/records/24376052/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:24376052:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:24376052:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:24376052:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:24376052:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:24376052:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:24376052:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/24376052/versions/latest",
+    "latest_html": "https://zenodo.org/records/24376052/latest",
+    "versions": "https://zenodo.org/api/records/24376052/versions",
+    "draft": "https://zenodo.org/api/records/24376052/draft",
+    "access_links": "https://zenodo.org/api/records/24376052/access/links",
+    "access_grants": "https://zenodo.org/api/records/24376052/access/grants",
+    "access_users": "https://zenodo.org/api/records/24376052/access/users",
+    "access_request": "https://zenodo.org/api/records/24376052/access/request",
+    "access": "https://zenodo.org/api/records/24376052/access",
+    "communities": "https://zenodo.org/api/records/24376052/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/24376052/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/24376052/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/24376052/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/24376052/quota-increase",
+    "requests": "https://zenodo.org/api/records/24376052/requests"
+  },
+  "updated": "2026-11-19T20:49:09.063090+00:00",
+  "recid": "24376052",
+  "revision": 4,
+  "files": [
+    {
+      "id": "4a0ec651-e0f0-4854-b7f5-d28f6948d172",
+      "key": "TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf",
+      "size": 375656,
+      "checksum": "md5:0741044091ac9c416c134fe02e2dabe5",
+      "links": {
+        "self": "https://zenodo.org/api/records/24376052/files/TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf/content"
+      }
+    }
+  ],
+  "swh": {},
+  "owners": [
+    {
+      "id": "1888593"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

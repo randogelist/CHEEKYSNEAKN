@@ -1,16 +1,22 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "zenodo_owner_id": 1888593,
-  "creator": "Suchan, Simon",
-  "search_query": "metadata.creators.person_or_org.name:\"Suchan, Simon\"",
+  "search_query": "owners:1888593",
   "all_versions": false,
-  "record_count": 3,
+  "owner_record_count": 5,
+  "record_count": 5,
   "records": [
     {
       "id": "23820713",
+      "conceptrecid": "23820712",
       "doi": "10.5281/zenodo.23820713",
       "title": "Critical-Threshold Representation Theory",
+      "creators": [
+        "Suchan, Simon"
+      ],
+      "publication_date": "2026-10-30",
       "modified": "2026-11-19T18:05:29.222786+00:00",
+      "version": "Experimental",
       "resource_type": "preprint",
       "files": [
         {
@@ -22,9 +28,15 @@
     },
     {
       "id": "24185514",
+      "conceptrecid": "24185513",
       "doi": "10.5281/zenodo.24185514",
       "title": "Global Regularity for Small \\(H^{1/2}\\) Data in the Periodic Three-Dimensional Navier–Stokes Equations: Quantitative Bounds and Lean Verification",
+      "creators": [
+        "Suchan, Simon"
+      ],
+      "publication_date": "2026-11-13",
       "modified": "2026-11-13T05:32:26.618485+00:00",
+      "version": null,
       "resource_type": "preprint",
       "files": [
         {
@@ -36,15 +48,61 @@
     },
     {
       "id": "24270681",
+      "conceptrecid": "24270680",
       "doi": "10.5281/zenodo.24270681",
       "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation, Part I: Common Hamiltonian Dynamics and an Inverse-Stokes Spectral Sector",
+      "creators": [
+        "Suchan, Simon"
+      ],
+      "publication_date": "2026-11-16",
       "modified": "2026-11-16T05:28:05.758983+00:00",
+      "version": null,
       "resource_type": "preprint",
       "files": [
         {
           "key": "TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf",
           "size": 251202,
           "checksum": "md5:c0b6c34b1a36ebb64f0f17e819b73326"
+        }
+      ]
+    },
+    {
+      "id": "24376052",
+      "conceptrecid": "24376051",
+      "doi": "10.5281/zenodo.24376052",
+      "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation. Part III: Conditional Excitation Scales and the Paula-Particle Candidate",
+      "creators": [
+        "Golkowski, Richard"
+      ],
+      "publication_date": "2026-11-19",
+      "modified": "2026-11-19T20:49:09.063090+00:00",
+      "version": null,
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_III_PREPRINT.pdf",
+          "size": 375656,
+          "checksum": "md5:0741044091ac9c416c134fe02e2dabe5"
+        }
+      ]
+    },
+    {
+      "id": "24408834",
+      "conceptrecid": "24408833",
+      "doi": "10.5281/zenodo.24408834",
+      "title": "Twenty Consequences of the Riemann Hypothesis in Hilbert Vector Resolvent Theory",
+      "creators": [
+        "Golkowski, Richard"
+      ],
+      "publication_date": "2026-11-21",
+      "modified": "2026-11-21T00:22:24.184118+00:00",
+      "version": null,
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "HVR_Twenty_RH_Consequences_Preprint.pdf",
+          "size": 532303,
+          "checksum": "md5:b899ac9f554dd9fa31c24954c43479eb"
         }
       ]
     }
