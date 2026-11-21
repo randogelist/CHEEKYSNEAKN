@@ -1,0 +1,121 @@
+{
+  "created": "2026-11-16T05:28:05.390977+00:00",
+  "modified": "2026-11-16T05:28:05.758983+00:00",
+  "id": 24270681,
+  "conceptrecid": "24270680",
+  "doi": "10.5281/zenodo.24270681",
+  "conceptdoi": "10.5281/zenodo.24270680",
+  "doi_url": "https://doi.org/10.5281/zenodo.24270681",
+  "metadata": {
+    "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation, Part I: Common Hamiltonian Dynamics and an Inverse-Stokes Spectral Sector",
+    "doi": "10.5281/zenodo.24270681",
+    "publication_date": "2026-11-16",
+    "description": "<p>A reduced Hamiltonian framework is developed for quantum matter, transverse electromagnetic modes, and transverse-traceless linearized gravitational modes. The central object is the derivation <span>\\(\\delta_H=(i/\\hbar)\\operatorname{ad}_{\\widehat H_{\\mathrm{tot}}}\\)</span> on a common canonical operator algebra. For a specified quadratic Hamiltonian and source couplings, the same derivation yields the Heisenberg form of quantum mechanics, the sourced transverse Maxwell equation, and the sourced transverse-traceless Einstein equation. A constraint-ideal criterion states the additional condition required for gauge and geometric constraints to define an invariant physical sector. A classical incompressible Navier&ndash;Stokes field is then admitted as a one-way central source through the transverse-traceless projection of its quadratic stress. Independently, a finite restriction of the inverse Stokes operator produces the exact spectrum <span>\\(K/n_j^2\\)</span>. Two elementary obstructions to simpler three-channel constructions are established, and an equal-power forced-shear balance gives a dynamical realization of the same inverse-square law. A Lamb-normalized shell assignment and a separately imported electroweak comparison are presented as phenomenological calibrations. The mathematical statements are conditional on their displayed hypotheses; no equivalence between Navier&ndash;Stokes theory, the Standard Model, and general relativity is assumed. The physical interpretation of the calibrated correspondences is left open.</p>",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Suchan, Simon",
+        "affiliation": null
+      }
+    ],
+    "keywords": [
+      "mathematical physics",
+      "constrained Hamiltonian systems",
+      "canonical commutator algebra",
+      "Schrödinger dynamics",
+      "Maxwell theory",
+      "linearized gravity",
+      "Navier–Stokes equations",
+      "helical Fourier modes",
+      "transverse-traceless projection",
+      "inverse Stokes operator",
+      "spectral hierarchy",
+      "quantum geometry"
+    ],
+    "language": "eng",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "24270680"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation, Part I: Common Hamiltonian Dynamics and an Inverse-Stokes Spectral Sector",
+  "links": {
+    "self": "https://zenodo.org/api/records/24270681",
+    "self_html": "https://zenodo.org/records/24270681",
+    "preview_html": "https://zenodo.org/records/24270681?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.24270681",
+    "self_doi": "https://doi.org/10.5281/zenodo.24270681",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24270681",
+    "reserve_doi": "https://zenodo.org/api/records/24270681/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/24270680",
+    "parent_html": "https://zenodo.org/records/24270680",
+    "parent_doi": "https://doi.org/10.5281/zenodo.24270680",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.24270680",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:24270681/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:24270681/sequence/default",
+    "files": "https://zenodo.org/api/records/24270681/files",
+    "media_files": "https://zenodo.org/api/records/24270681/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:24270681:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:24270681:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:24270681:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:24270681:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:24270681:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:24270681:TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/24270681/versions/latest",
+    "latest_html": "https://zenodo.org/records/24270681/latest",
+    "versions": "https://zenodo.org/api/records/24270681/versions",
+    "draft": "https://zenodo.org/api/records/24270681/draft",
+    "access_links": "https://zenodo.org/api/records/24270681/access/links",
+    "access_grants": "https://zenodo.org/api/records/24270681/access/grants",
+    "access_users": "https://zenodo.org/api/records/24270681/access/users",
+    "access_request": "https://zenodo.org/api/records/24270681/access/request",
+    "access": "https://zenodo.org/api/records/24270681/access",
+    "communities": "https://zenodo.org/api/records/24270681/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/24270681/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/24270681/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/24270681/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/24270681/quota-increase",
+    "requests": "https://zenodo.org/api/records/24270681/requests"
+  },
+  "updated": "2026-11-16T05:28:05.758983+00:00",
+  "recid": "24270681",
+  "revision": 3,
+  "files": [
+    {
+      "id": "2d087b86-567d-49d6-b4b2-8e8aa23719cf",
+      "key": "TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf",
+      "size": 251202,
+      "checksum": "md5:c0b6c34b1a36ebb64f0f17e819b73326",
+      "links": {
+        "self": "https://zenodo.org/api/records/24270681/files/TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1888593"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

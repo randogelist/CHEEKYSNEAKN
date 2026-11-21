@@ -1,1 +1,112 @@
-{"created": "2026-10-30T21:24:38.767547+00:00", "modified": "2026-11-19T18:05:29.222786+00:00", "id": 23820713, "conceptrecid": "23820712", "doi": "10.5281/zenodo.23820713", "conceptdoi": "10.5281/zenodo.23820712", "doi_url": "https://doi.org/10.5281/zenodo.23820713", "metadata": {"title": "Critical-Threshold Representation Theory", "doi": "10.5281/zenodo.23820713", "publication_date": "2026-10-30", "access_right": "open", "creators": [{"name": "Suchan, Simon", "affiliation": null}], "dates": [{"type": "other"}], "version": "Experimental", "language": "eng", "resource_type": {"title": "Preprint", "type": "publication", "subtype": "preprint"}, "license": {"id": "cc-by-4.0"}, "relations": {"version": [{"index": 0, "is_last": true, "parent": {"pid_type": "recid", "pid_value": "23820712"}}]}}, "title": "Critical-Threshold Representation Theory", "links": {"self": "https://zenodo.org/api/records/23820713", "self_html": "https://zenodo.org/records/23820713", "preview_html": "https://zenodo.org/records/23820713?preview=1", "doi": "https://doi.org/10.5281/zenodo.23820713", "self_doi": "https://doi.org/10.5281/zenodo.23820713", "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23820713", "reserve_doi": "https://zenodo.org/api/records/23820713/draft/pids/doi", "parent": "https://zenodo.org/api/records/23820712", "parent_html": "https://zenodo.org/records/23820712", "parent_doi": "https://doi.org/10.5281/zenodo.23820712", "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23820712", "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23820713/manifest", "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23820713/sequence/default", "files": "https://zenodo.org/api/records/23820713/files", "media_files": "https://zenodo.org/api/records/23820713/media-files", "thumbnails": {"10": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E10,/0/default.jpg", "50": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E50,/0/default.jpg", "100": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E100,/0/default.jpg", "250": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E250,/0/default.jpg", "750": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E750,/0/default.jpg", "1200": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E1200,/0/default.jpg"}, "latest": "https://zenodo.org/api/records/23820713/versions/latest", "latest_html": "https://zenodo.org/records/23820713/latest", "versions": "https://zenodo.org/api/records/23820713/versions", "draft": "https://zenodo.org/api/records/23820713/draft", "access_links": "https://zenodo.org/api/records/23820713/access/links", "access_grants": "https://zenodo.org/api/records/23820713/access/grants", "access_users": "https://zenodo.org/api/records/23820713/access/users", "access_request": "https://zenodo.org/api/records/23820713/access/request", "access": "https://zenodo.org/api/records/23820713/access", "communities": "https://zenodo.org/api/records/23820713/communities", "communities-suggestions": "https://zenodo.org/api/records/23820713/communities-suggestions", "request_deletion": "https://zenodo.org/api/records/23820713/request-deletion", "file_modification": "https://zenodo.org/api/records/23820713/file-modification", "quota_increase": "https://zenodo.org/api/records/23820713/quota-increase", "requests": "https://zenodo.org/api/records/23820713/requests"}, "updated": "2026-11-19T18:05:29.222786+00:00", "recid": "23820713", "revision": 4, "files": [{"id": "008e5a2b-e3f8-4b3c-8cc8-128921db8eb0", "key": "Critical_Threshold_Representation_Theory.pdf", "size": 520610, "checksum": "md5:b93b513fe552cf7e880009ca2c47b5f5", "links": {"self": "https://zenodo.org/api/records/23820713/files/Critical_Threshold_Representation_Theory.pdf/content"}}], "swh": {}, "owners": [{"id": "1888593"}], "status": "published", "stats": {"downloads": 9, "unique_downloads": 9, "views": 74, "unique_views": 56, "version_downloads": 9, "version_unique_downloads": 9, "version_unique_views": 56, "version_views": 74}, "state": "done", "submitted": true}
+{
+  "created": "2026-10-30T21:24:38.767547+00:00",
+  "modified": "2026-11-19T18:05:29.222786+00:00",
+  "id": 23820713,
+  "conceptrecid": "23820712",
+  "doi": "10.5281/zenodo.23820713",
+  "conceptdoi": "10.5281/zenodo.23820712",
+  "doi_url": "https://doi.org/10.5281/zenodo.23820713",
+  "metadata": {
+    "title": "Critical-Threshold Representation Theory",
+    "doi": "10.5281/zenodo.23820713",
+    "publication_date": "2026-10-30",
+    "access_right": "open",
+    "creators": [
+      {
+        "name": "Suchan, Simon",
+        "affiliation": null
+      }
+    ],
+    "dates": [
+      {
+        "type": "other"
+      }
+    ],
+    "version": "Experimental",
+    "language": "eng",
+    "resource_type": {
+      "title": "Preprint",
+      "type": "publication",
+      "subtype": "preprint"
+    },
+    "license": {
+      "id": "cc-by-4.0"
+    },
+    "relations": {
+      "version": [
+        {
+          "index": 0,
+          "is_last": true,
+          "parent": {
+            "pid_type": "recid",
+            "pid_value": "23820712"
+          }
+        }
+      ]
+    }
+  },
+  "title": "Critical-Threshold Representation Theory",
+  "links": {
+    "self": "https://zenodo.org/api/records/23820713",
+    "self_html": "https://zenodo.org/records/23820713",
+    "preview_html": "https://zenodo.org/records/23820713?preview=1",
+    "doi": "https://doi.org/10.5281/zenodo.23820713",
+    "self_doi": "https://doi.org/10.5281/zenodo.23820713",
+    "self_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23820713",
+    "reserve_doi": "https://zenodo.org/api/records/23820713/draft/pids/doi",
+    "parent": "https://zenodo.org/api/records/23820712",
+    "parent_html": "https://zenodo.org/records/23820712",
+    "parent_doi": "https://doi.org/10.5281/zenodo.23820712",
+    "parent_doi_html": "https://zenodo.org/doi/10.5281/zenodo.23820712",
+    "self_iiif_manifest": "https://zenodo.org/api/iiif/record:23820713/manifest",
+    "self_iiif_sequence": "https://zenodo.org/api/iiif/record:23820713/sequence/default",
+    "files": "https://zenodo.org/api/records/23820713/files",
+    "media_files": "https://zenodo.org/api/records/23820713/media-files",
+    "thumbnails": {
+      "10": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E10,/0/default.jpg",
+      "50": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E50,/0/default.jpg",
+      "100": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E100,/0/default.jpg",
+      "250": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E250,/0/default.jpg",
+      "750": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E750,/0/default.jpg",
+      "1200": "https://zenodo.org/api/iiif/record:23820713:Critical_Threshold_Representation_Theory.pdf/full/%5E1200,/0/default.jpg"
+    },
+    "latest": "https://zenodo.org/api/records/23820713/versions/latest",
+    "latest_html": "https://zenodo.org/records/23820713/latest",
+    "versions": "https://zenodo.org/api/records/23820713/versions",
+    "draft": "https://zenodo.org/api/records/23820713/draft",
+    "access_links": "https://zenodo.org/api/records/23820713/access/links",
+    "access_grants": "https://zenodo.org/api/records/23820713/access/grants",
+    "access_users": "https://zenodo.org/api/records/23820713/access/users",
+    "access_request": "https://zenodo.org/api/records/23820713/access/request",
+    "access": "https://zenodo.org/api/records/23820713/access",
+    "communities": "https://zenodo.org/api/records/23820713/communities",
+    "communities-suggestions": "https://zenodo.org/api/records/23820713/communities-suggestions",
+    "request_deletion": "https://zenodo.org/api/records/23820713/request-deletion",
+    "file_modification": "https://zenodo.org/api/records/23820713/file-modification",
+    "quota_increase": "https://zenodo.org/api/records/23820713/quota-increase",
+    "requests": "https://zenodo.org/api/records/23820713/requests"
+  },
+  "updated": "2026-11-19T18:05:29.222786+00:00",
+  "recid": "23820713",
+  "revision": 4,
+  "files": [
+    {
+      "id": "008e5a2b-e3f8-4b3c-8cc8-128921db8eb0",
+      "key": "Critical_Threshold_Representation_Theory.pdf",
+      "size": 520610,
+      "checksum": "md5:b93b513fe552cf7e880009ca2c47b5f5",
+      "links": {
+        "self": "https://zenodo.org/api/records/23820713/files/Critical_Threshold_Representation_Theory.pdf/content"
+      }
+    }
+  ],
+  "swh": null,
+  "owners": [
+    {
+      "id": "1888593"
+    }
+  ],
+  "status": "published",
+  "state": "done",
+  "submitted": true
+}

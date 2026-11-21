@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "zenodo_owner_id": 1888593,
+  "creator": "Suchan, Simon",
+  "search_query": "metadata.creators.person_or_org.name:\"Suchan, Simon\"",
+  "all_versions": false,
+  "record_count": 3,
+  "records": [
+    {
+      "id": "23820713",
+      "doi": "10.5281/zenodo.23820713",
+      "title": "Critical-Threshold Representation Theory",
+      "modified": "2026-11-19T18:05:29.222786+00:00",
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "Critical_Threshold_Representation_Theory.pdf",
+          "size": 520610,
+          "checksum": "md5:b93b513fe552cf7e880009ca2c47b5f5"
+        }
+      ]
+    },
+    {
+      "id": "24185514",
+      "doi": "10.5281/zenodo.24185514",
+      "title": "Global Regularity for Small \\(H^{1/2}\\) Data in the Periodic Three-Dimensional Navier–Stokes Equations: Quantitative Bounds and Lean Verification",
+      "modified": "2026-11-13T05:32:26.618485+00:00",
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "PERIODIC_NAVIER_STOKES_CRITICAL_SOBOLEV_PREPRINT.pdf",
+          "size": 364705,
+          "checksum": "md5:dbe3037021a28a6c69c4182faa1e9a5d"
+        }
+      ]
+    },
+    {
+      "id": "24270681",
+      "doi": "10.5281/zenodo.24270681",
+      "title": "Toward a Unified Spectral Geometry of Matter, Gauge Fields, and Gravitation, Part I: Common Hamiltonian Dynamics and an Inverse-Stokes Spectral Sector",
+      "modified": "2026-11-16T05:28:05.758983+00:00",
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "TOWARD_UNIFIED_SPECTRAL_GEOMETRY_PART_I_REDESIGNED_PREPRINT.pdf",
+          "size": 251202,
+          "checksum": "md5:c0b6c34b1a36ebb64f0f17e819b73326"
+        }
+      ]
+    }
+  ]
+}
