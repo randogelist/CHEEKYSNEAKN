@@ -2,13 +2,13 @@
 set -euo pipefail
 
 readonly owner_id=1888593
-readonly creator='Suchan, Simon'
 readonly api='https://zenodo.org/api/records'
 readonly root='zenodo'
 readonly page_size=25
 readonly max_file_size=104857600
-readonly user_agent='CHEEKYSNEAKN/2.0 (+https://github.com/randogelist/CHEEKYSNEAKN)'
-readonly query="metadata.creators.person_or_org.name:\"$creator\""
+readonly user_agent='CHEEKYSNEAKN/2.1 (+https://github.com/randogelist/CHEEKYSNEAKN)'
+readonly query="owners:$owner_id"
+readonly all_versions=false
 
 stage=$(mktemp -d)
 trap 'rm -rf -- "$stage"' EXIT
@@ -44,7 +44,7 @@ page=1
 
 while :; do
   page_json="$stage/search/page-$page.json"
-  search_url="$api?q=$encoded_query&size=$page_size&page=$page&all_versions=false&sort=mostrecent"
+  search_url="$api?q=$encoded_query&size=$page_size&page=$page&all_versions=$all_versions&sort=mostrecent"
   fetch "$search_url" "$page_json"
 
   jq -e '(.hits.hits | type == "array") and
@@ -80,7 +80,7 @@ while :; do
 done
 
 if (( expected_total == 0 )); then
-  echo "No Zenodo records matched creator $creator." >&2
+  echo "No Zenodo records matched owner profile $owner_id." >&2
   exit 1
 fi
 
@@ -96,27 +96,15 @@ matched=0
 while IFS= read -r hit; do
   id=$(jq -er '.id | tostring | select(test("^[0-9]+$"))' <<< "$hit")
   raw="$stage/record-$id.json"
-  printf '%s\n' "$hit" > "$raw"
-
-  if ! jq -e '.owners | type == "array"' "$raw" > /dev/null 2>&1; then
-    fetch "$api/$id" "$raw"
-  fi
+  fetch "$api/$id" "$raw"
 
   jq -e --arg id "$id" '(.id | tostring) == $id' "$raw" > /dev/null
 
   if ! jq -e --arg owner "$owner_id" '
       ((.owners // []) | any(.[]; (.id | tostring) == $owner))
     ' "$raw" > /dev/null; then
-    echo "Skipping record $id: it is not owned by Zenodo profile $owner_id."
-    continue
-  fi
-
-  if ! jq -e --arg creator "$creator" '
-      ((.metadata.creators // [])
-        | any(.[]; ((.name // .person_or_org.name // "") == $creator)))
-    ' "$raw" > /dev/null; then
-    echo "Skipping record $id: the exact creator name is not present."
-    continue
+    echo "Zenodo owner query returned record $id without owner $owner_id." >&2
+    exit 1
   fi
 
   resource_type=$(jq -r '.metadata.resource_type.type // .metadata.upload_type // ""' "$raw")
@@ -180,9 +168,13 @@ while IFS= read -r hit; do
         .files | if type == "array" then . else [.entries[]?] end;
       {
         id: (.id | tostring),
+        conceptrecid: (.conceptrecid // .parent.id // null),
         doi: (.doi // .pids.doi.identifier // .metadata.doi // null),
         title: (.metadata.title // .title),
+        creators: [(.metadata.creators // [])[] | (.name // .person_or_org.name // empty)],
+        publication_date: (.metadata.publication_date // null),
         modified: (.modified // .updated // null),
+        version: (.metadata.version // null),
         resource_type: (.metadata.resource_type.subtype // .metadata.resource_type.type // null),
         files: ([file_entries[] | {key, size, checksum}] | sort_by(.key))
       }
@@ -191,18 +183,22 @@ while IFS= read -r hit; do
 done < <(jq -c '.[]' "$stage/hits.json")
 
 if (( matched == 0 )); then
-  echo "The creator search returned no owned publication records for profile $owner_id." >&2
+  echo "The owner search returned no open publication records for profile $owner_id." >&2
   exit 1
 fi
 
-jq -s --arg owner "$owner_id" --arg creator "$creator" --arg query "$query" '
+jq -s \
+  --arg owner "$owner_id" \
+  --arg query "$query" \
+  --argjson allVersions "$all_versions" \
+  --argjson ownerTotal "$expected_total" '
     sort_by(.id | tonumber) as $records
     | {
-        schema_version: 1,
+        schema_version: 2,
         zenodo_owner_id: ($owner | tonumber),
-        creator: $creator,
         search_query: $query,
-        all_versions: false,
+        all_versions: $allVersions,
+        owner_record_count: $ownerTotal,
         record_count: ($records | length),
         records: $records
       }
@@ -210,4 +206,5 @@ jq -s --arg owner "$owner_id" --arg creator "$creator" --arg query "$query" '
 
 rm -rf -- "$root"
 mv -- "$stage/export" "$root"
-printf 'Staged %s verified Zenodo publication records in %s/.\n' "$matched" "$root"
+printf 'Staged %s verified Zenodo publication records owned by profile %s in %s/.\n' \
+  "$matched" "$owner_id" "$root"
