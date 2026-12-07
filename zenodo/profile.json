@@ -3,8 +3,8 @@
   "zenodo_owner_id": 1888593,
   "search_query": "owners:1888593",
   "all_versions": false,
-  "owner_record_count": 5,
-  "record_count": 5,
+  "owner_record_count": 6,
+  "record_count": 6,
   "records": [
     {
       "id": "23820713",
@@ -103,6 +103,26 @@
           "key": "HVR_Twenty_RH_Consequences_Preprint.pdf",
           "size": 532303,
           "checksum": "md5:b899ac9f554dd9fa31c24954c43479eb"
+        }
+      ]
+    },
+    {
+      "id": "24908647",
+      "conceptrecid": "24908646",
+      "doi": "10.5281/zenodo.24908647",
+      "title": "Least prime factors of Mersenne numbers and the density of prime roots",
+      "creators": [
+        "Golkowski, Richard"
+      ],
+      "publication_date": "2026-12-06",
+      "modified": "2026-12-06T22:52:49.131769+00:00",
+      "version": null,
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "Least_Mersenne_Factors_v5 (3).pdf",
+          "size": 509953,
+          "checksum": "md5:98a02b8b94a5254d446be1e46231b017"
         }
       ]
     }
