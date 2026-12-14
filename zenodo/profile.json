@@ -3,8 +3,8 @@
   "zenodo_owner_id": 1888593,
   "search_query": "owners:1888593",
   "all_versions": false,
-  "owner_record_count": 6,
-  "record_count": 6,
+  "owner_record_count": 7,
+  "record_count": 7,
   "records": [
     {
       "id": "23820713",
@@ -123,6 +123,26 @@
           "key": "Least_Mersenne_Factors_v5 (3).pdf",
           "size": 509953,
           "checksum": "md5:98a02b8b94a5254d446be1e46231b017"
+        }
+      ]
+    },
+    {
+      "id": "25181568",
+      "conceptrecid": "25181567",
+      "doi": "10.5281/zenodo.25181568",
+      "title": "A Lean-Checked Multiplication Lower Bound over Prime Fields",
+      "creators": [
+        "Suchan, Simon"
+      ],
+      "publication_date": "2026-12-14",
+      "modified": "2026-12-14T07:42:50.629574+00:00",
+      "version": null,
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "Worldwide_Monster_Retirement_Theorem_Research_Paper (3).pdf",
+          "size": 502960,
+          "checksum": "md5:09d227a964682a87e56f133bd990d9e5"
         }
       ]
     }
