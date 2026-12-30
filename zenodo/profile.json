@@ -3,8 +3,8 @@
   "zenodo_owner_id": 1888593,
   "search_query": "owners:1888593",
   "all_versions": false,
-  "owner_record_count": 7,
-  "record_count": 7,
+  "owner_record_count": 8,
+  "record_count": 8,
   "records": [
     {
       "id": "23820713",
@@ -143,6 +143,26 @@
           "key": "Worldwide_Monster_Retirement_Theorem_Research_Paper (3).pdf",
           "size": 502960,
           "checksum": "md5:09d227a964682a87e56f133bd990d9e5"
+        }
+      ]
+    },
+    {
+      "id": "25423936",
+      "conceptrecid": "25423935",
+      "doi": "10.5281/zenodo.25423936",
+      "title": "Joint Hypertranscendence of Even Translates of the Riemann Zeta Function",
+      "creators": [
+        "Golkowski, Richard"
+      ],
+      "publication_date": "2026-12-19",
+      "modified": "2026-12-19T17:11:52.586625+00:00",
+      "version": null,
+      "resource_type": "preprint",
+      "files": [
+        {
+          "key": "Joint-Hypertranscendence.pdf",
+          "size": 418977,
+          "checksum": "md5:c03ba119ee456575c5563606506611ca"
         }
       ]
     }
